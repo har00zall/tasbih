@@ -1,0 +1,4 @@
+#Fri Apr 05 16:29:40 WIB 2024
+base.0=D\:\\Projects\\Flutters\\tasbih\\build\\app\\intermediates\\dex\\debug\\mergeDexDebug\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex
